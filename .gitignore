@@ -1,0 +1,14 @@
+# Personal/local artifacts
+extractions/
+output/
+blog-repo/
+
+# OS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+
+# Local Claude Code config
+.claude/
